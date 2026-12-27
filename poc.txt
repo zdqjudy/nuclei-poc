@@ -28698,6 +28698,7 @@
 ./poc/cve/CVE-2010-1540_7.yaml
 ./poc/cve/CVE-2010-1540_8.yaml
 ./poc/cve/CVE-2010-1540_9.yaml
+./poc/cve/CVE-2010-1586.yaml
 ./poc/cve/CVE-2010-1586_1.yaml
 ./poc/cve/CVE-2010-1586_10.yaml
 ./poc/cve/CVE-2010-1586_11.yaml
