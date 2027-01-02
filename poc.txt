@@ -157614,6 +157614,7 @@
 ./poc/cve/CVE-2026-146741-redux_framework-14b94874-ccdc-43ef-af26-d59a0f5b8fe8.yaml
 ./poc/cve/CVE-2026-146759-stockpack-d7416405-f8a0-40c4-83ba-c2041886f377.yaml
 ./poc/cve/CVE-2026-1470.yaml
+./poc/cve/CVE-2026-147263-email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/cve/CVE-2026-147295-top_10-90a0daa1-276d-4308-ba2b-839ebfc1fe65.yaml
 ./poc/cve/CVE-2026-147296-spin_wheel-64513d86-b712-47cf-80b3-a2c570686b20.yaml
 ./poc/cve/CVE-2026-147297-zoloblocks-53ecf0f8-8ce5-4e56-a5a9-f7e39f7abc4f.yaml
@@ -158248,6 +158249,7 @@
 ./poc/cve/CVE-2026-15649-powerkit-f86c6ada-112b-4b1f-b1ac-7dd4920953c8.yaml
 ./poc/cve/CVE-2026-1565-wp_user_frontend-2c358cbe-7600-43a1-94a3-1530cdb5a9f3.yaml
 ./poc/cve/CVE-2026-15650-rt_mega_menu-024d5962-0e8f-43cb-90dc-c282a5e436f2.yaml
+./poc/cve/CVE-2026-156503-translatepress_multilingual-56fc4123-f880-4372-9fb9-ba00bb00084b.yaml
 ./poc/cve/CVE-2026-15651-wp_tripadvisor_review_slider-a0d38788-5f90-4ab1-8df1-1c67c1052e6d.yaml
 ./poc/cve/CVE-2026-15652-easy_accordion_free-eb0fb0a7-b9f7-42db-b826-fc09090bd817.yaml
 ./poc/cve/CVE-2026-15653-visualizer-914554fd-1525-4925-bce4-2df4a8df5dbf.yaml
@@ -279884,6 +279886,7 @@
 ./poc/other/translatepress_multilingual-2f751942-17be-48e5-9ec8-9204b784d45d.yaml
 ./poc/other/translatepress_multilingual-416e39c1-863a-42a1-8c6c-43ea87f29191.yaml
 ./poc/other/translatepress_multilingual-4f4ebf09-b089-4118-a0ee-399243253f9c.yaml
+./poc/other/translatepress_multilingual-56fc4123-f880-4372-9fb9-ba00bb00084b.yaml
 ./poc/other/translatepress_multilingual-571fd575-ff03-465f-9e3c-574e93586396.yaml
 ./poc/other/translatepress_multilingual-5aa613cb-a90b-4444-8066-5781cefda1be.yaml
 ./poc/other/translatepress_multilingual-5ca0e369-45a1-4601-bd9b-33a0bb5ca062.yaml
@@ -313124,6 +313127,7 @@
 ./poc/sql/CVE-2026-14602-remote_api-5f3d8928-1257-4e65-9fcf-24d303acdb9e.yaml
 ./poc/sql/CVE-2026-146615-marqueex-1d8c3bd3-9dbc-46b7-b0a4-8a230770bb52.yaml
 ./poc/sql/CVE-2026-146704-business_directory_plugin-40c348d1-00ae-4dba-ac98-66109bb20926.yaml
+./poc/sql/CVE-2026-147263-email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/sql/CVE-2026-147758-fakerpress-c3e507ac-1a84-4dc8-ad93-df201e10db36.yaml
 ./poc/sql/CVE-2026-147764-smart_slider_3-7313dbc0-19f2-42de-9dd8-82401a70f621.yaml
 ./poc/sql/CVE-2026-14782-ameliabooking-b3a58e68-d1f1-4d4f-ac64-bc6cb7dbdbfc.yaml
@@ -317224,6 +317228,7 @@
 ./poc/sql/email_customizer_for_woocommerce_with_drag_drop_builder-e74e1a7c-4fe6-4041-8c4c-13389dacb9db.yaml
 ./poc/sql/email_encoder_bundle-f77fd946-b3fa-4f5d-87c5-bfdb1ef9cdd4.yaml
 ./poc/sql/email_header_footer-39fb0499-9ab4-4a2f-b0db-ece86bcf4d42.yaml
+./poc/sql/email_log-6edbae4c-7940-432a-bb3a-33efda3facec.yaml
 ./poc/sql/email_newsletter-74f8af2b-69fb-41db-b978-62709322aed3.yaml
 ./poc/sql/email_notification_on_login-4fb5bd77-2841-4d41-aaa7-387bdb1f50b1.yaml
 ./poc/sql/email_posts_to_subscribers-7730d670-d270-4755-bc9a-550498a28edb.yaml
